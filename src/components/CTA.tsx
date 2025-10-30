@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { MessageCircle, Phone } from "lucide-react";
 
 const CTA = () => {
-  const whatsappNumber = "5511999999999"; // Substituir pelo número real
+  const whatsappNumber = "5512390791129";
   const whatsappMessage = "Olá! Gostaria de solicitar um orçamento para baterias Cral.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -31,10 +31,10 @@ const CTA = () => {
               size="lg"
               variant="outline"
               className="bg-white/10 hover:bg-white/20 text-white border-white/30 h-16 px-10 backdrop-blur-sm"
-              onClick={() => window.location.href = 'tel:+5511999999999'}
+              onClick={() => window.location.href = 'tel:+5512390791129'}
             >
               <Phone className="h-6 w-6 mr-2" />
-              (11) 99999-9999
+              (12) 3907-9129
             </Button>
           </div>
         </div>

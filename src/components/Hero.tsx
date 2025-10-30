@@ -1,9 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { MessageCircle, Phone } from "lucide-react";
-import batteriesImage from "@/assets/cral-batteries.png";
+import batteriesImage from "@/assets/cral-battery-product.png";
 
 const Hero = () => {
-  const whatsappNumber = "5511999999999"; // Substituir pelo número real
+  const whatsappNumber = "5512390791129";
   const whatsappMessage = "Olá! Gostaria de solicitar um orçamento para baterias Cral.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -39,20 +39,20 @@ const Hero = () => {
                 size="lg"
                 variant="outline"
                 className="bg-white/10 hover:bg-white/20 text-white border-white/30 h-14 px-8 backdrop-blur-sm"
-                onClick={() => window.location.href = 'tel:+5511999999999'}
+                onClick={() => window.location.href = 'tel:+5512390791129'}
               >
                 <Phone className="h-5 w-5 mr-2" />
-                Ligar Agora
+                (12) 3907-9129
               </Button>
             </div>
           </div>
           
-          <div className="relative">
-            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
+          <div className="relative flex items-center justify-center">
+            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl max-w-md mx-auto">
               <img 
                 src={batteriesImage} 
-                alt="Baterias Cral - Alta qualidade e durabilidade"
-                className="w-full h-auto"
+                alt="Bateria Cral Standard - Alta qualidade e durabilidade"
+                className="w-full h-auto object-contain"
               />
             </div>
             <div className="absolute -inset-4 bg-accent/20 rounded-2xl blur-3xl -z-0"></div>
