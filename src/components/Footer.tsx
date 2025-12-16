@@ -1,7 +1,7 @@
 import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 
 const Footer = () => {
-  const whatsappNumber = "5512390791129";
+  const whatsappNumber = "551239079129";
   const whatsappUrl = `https://wa.me/${whatsappNumber}`;
 
   return (
@@ -18,7 +18,7 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Contato</h4>
             <div className="space-y-3">
-              <a href="tel:+5512390791129" className="flex items-center gap-2 text-background/80 hover:text-accent transition-colors">
+              <a href="tel:+551239079129" className="flex items-center gap-2 text-background/80 hover:text-accent transition-colors">
                 <Phone className="h-4 w-4" />
                 (12) 3907-9129
               </a>

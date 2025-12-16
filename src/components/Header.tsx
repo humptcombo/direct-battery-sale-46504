@@ -15,7 +15,7 @@ const Header = () => {
           </div>
           
           <div className="flex items-center gap-4">
-            <a href="tel:+5512390791129" className="hidden md:flex items-center gap-2 text-sm font-medium text-white hover:text-white/80 transition-colors drop-shadow-md">
+            <a href="tel:+551239079129" className="hidden md:flex items-center gap-2 text-sm font-medium text-white hover:text-white/80 transition-colors drop-shadow-md">
               <Phone className="h-4 w-4" />
               (12) 3907-9129
             </a>
