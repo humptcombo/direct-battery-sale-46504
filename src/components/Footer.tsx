@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-2xl font-bold mb-4 text-accent">BATERIA CRAL</h3>
+            <h3 className="text-2xl font-bold mb-4 text-accent">Pinheiro Bateria SJC</h3>
             <p className="text-background/80 mb-4">
               Baterias automotivas de alta qualidade com garantia e suporte técnico especializado.
             </p>
@@ -44,7 +44,7 @@ const Footer = () => {
         </div>
         
         <div className="border-t border-background/20 mt-8 pt-8 text-center text-background/60">
-          <p>&copy; {new Date().getFullYear()} Bateria Cral. Todos os direitos reservados.</p>
+          <p>&copy; {new Date().getFullYear()} Pinheiro Bateria SJC. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>
