@@ -10,10 +10,10 @@ const CTA = () => {
     <section className="py-20 text-foreground">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center space-y-8">
-          <h2 className="text-4xl md:text-5xl font-bold leading-tight">
+          <h2 className="text-4xl md:text-5xl font-bold leading-tight text-stroke-lg">
             Pronto para Garantir a Energia do seu Veículo?
           </h2>
-          <p className="text-xl text-foreground/80">
+          <p className="text-xl text-foreground/90 text-stroke">
             Entre em contato agora mesmo e solicite seu orçamento sem compromisso
           </p>
           
