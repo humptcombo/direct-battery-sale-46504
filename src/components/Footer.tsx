@@ -5,7 +5,7 @@ const Footer = () => {
   const whatsappUrl = `https://wa.me/${whatsappNumber}`;
 
   return (
-    <footer className="bg-foreground text-background py-12">
+    <footer className="bg-foreground/95 backdrop-blur-sm text-background py-12">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-3 gap-8">
           <div>

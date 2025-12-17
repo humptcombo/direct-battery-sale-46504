@@ -7,7 +7,7 @@ const CTA = () => {
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
-    <section className="py-20 bg-gradient-to-br from-primary to-primary/90 text-primary-foreground">
+    <section className="py-20 bg-primary/90 backdrop-blur-sm text-primary-foreground">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center space-y-8">
           <h2 className="text-4xl md:text-5xl font-bold leading-tight">

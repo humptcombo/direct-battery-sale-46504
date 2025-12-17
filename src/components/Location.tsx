@@ -8,7 +8,7 @@ const Location = () => {
   const googleMapsDirectUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 
   return (
-    <section className="py-16 bg-muted/50">
+    <section className="py-16 bg-background/70 backdrop-blur-sm">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -21,11 +21,11 @@ const Location = () => {
 
         <div className="grid lg:grid-cols-2 gap-8 items-start max-w-6xl mx-auto">
           <div className="space-y-6">
-            <div className="bg-card p-6 rounded-lg border-2 hover:border-accent transition-colors">
+            <div className="bg-amber-50/90 backdrop-blur-sm p-6 rounded-lg border-2 border-amber-400/50 hover:border-amber-500 transition-colors">
               <div className="flex items-start gap-4">
                 <div className="flex-shrink-0">
-                  <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
-                    <MapPin className="h-6 w-6 text-accent" />
+                  <div className="w-12 h-12 rounded-lg bg-amber-400/20 flex items-center justify-center">
+                    <MapPin className="h-6 w-6 text-amber-600" />
                   </div>
                 </div>
                 <div>
@@ -58,7 +58,7 @@ const Location = () => {
               </Button>
             </div>
 
-            <div className="bg-card p-6 rounded-lg border">
+            <div className="bg-amber-50/90 backdrop-blur-sm p-6 rounded-lg border-2 border-amber-400/50">
               <h4 className="text-lg font-semibold mb-4">Horário de Atendimento</h4>
               <div className="space-y-2 text-muted-foreground">
                 <p className="flex justify-between">

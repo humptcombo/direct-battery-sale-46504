@@ -25,7 +25,7 @@ const Features = () => {
   ];
 
   return (
-    <section className="py-16 bg-background">
+    <section className="py-16 bg-background/70 backdrop-blur-sm">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -37,9 +37,6 @@ const Features = () => {
           <div className="mt-6 flex flex-col sm:flex-row gap-4 justify-center">
             <span className="inline-flex items-center px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium">
               Baterias de todos os amperes disponíveis
-            </span>
-            <span className="inline-flex items-center px-4 py-2 bg-accent/20 text-accent-foreground rounded-full text-sm font-medium">
-              Entrega em toda São José dos Campos
             </span>
           </div>
         </div>
