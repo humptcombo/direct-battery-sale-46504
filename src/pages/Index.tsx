@@ -15,7 +15,7 @@ const Index = () => {
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Baterias Cral em São José dos Campos - SP. Energia e qualidade para seu veículo. Parcelamento facilitado, entrega grátis e garantia estendida. Solicite seu orçamento! Tel: 1239079129');
+      metaDescription.setAttribute('content', 'Baterias Cral em São José dos Campos - SP. Energia e qualidade para seu veículo. Parcelamento facilitado, entrega grátis e garantia estendida. Solicite seu orçamento! Tel: (12) 3907-9129');
     }
   }, []);
 
