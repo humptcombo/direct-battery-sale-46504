@@ -108,21 +108,3 @@ All colors MUST be HSL.
     @apply bg-background text-foreground;
   }
 }
-
-@layer utilities {
-  .text-stroke {
-    text-shadow: 
-      -1px -1px 0 #fbab1c,
-      1px -1px 0 #fbab1c,
-      -1px 1px 0 #fbab1c,
-      1px 1px 0 #fbab1c;
-  }
-  
-  .text-stroke-lg {
-    text-shadow: 
-      -2px -2px 0 #fbab1c,
-      2px -2px 0 #fbab1c,
-      -2px 2px 0 #fbab1c,
-      2px 2px 0 #fbab1c;
-  }
-}

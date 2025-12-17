@@ -29,10 +29,10 @@ const Benefits = () => {
     <section className="py-16">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-stroke">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Por que escolher a Bateria Cral?
           </h2>
-          <p className="text-lg text-foreground/90 max-w-2xl mx-auto text-stroke">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Oferecemos as melhores condições e serviços para garantir sua satisfação
           </p>
         </div>
