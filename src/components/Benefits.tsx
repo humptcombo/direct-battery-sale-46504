@@ -11,7 +11,7 @@ const Benefits = () => {
     {
       icon: Truck,
       title: "Entrega e Instalação Grátis",
-      description: "Instalamos sua bateria sem custo adicional na região",
+      description: "Entrega e instalação grátis em toda São José dos Campos",
     },
     {
       icon: Shield,
