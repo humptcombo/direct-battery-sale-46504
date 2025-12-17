@@ -6,17 +6,17 @@ const Benefits = () => {
     {
       icon: CreditCard,
       title: "Parcelamento Facilitado",
-      description: "Parcele em até 3X sem juros e Garantia 12 meses pela fábrica Cral",
+      description: "Parcele em até 3X sem juros",
     },
     {
       icon: Truck,
-      title: "Entrega e Instalação Grátis",
-      description: "Entrega e instalação grátis em toda São José dos Campos",
+      title: "Entrega em toda São José dos Campos",
+      description: "Entrega e instalação grátis em toda a cidade",
     },
     {
       icon: Shield,
       title: "Garantia Estendida",
-      description: "Garantia de fábrica e suporte técnico especializado",
+      description: "Garantia de 12 meses pela fábrica Cral",
     },
     {
       icon: Clock,
