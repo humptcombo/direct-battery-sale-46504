@@ -9,7 +9,6 @@ const Hero = () => {
 
   return (
     <section className="relative text-primary-foreground overflow-hidden">
-      <div className="absolute inset-0 bg-black/40" />
       
       <div className="container mx-auto px-4 py-12 md:py-20 relative z-10">
         <div className="grid md:grid-cols-2 gap-8 items-center">
