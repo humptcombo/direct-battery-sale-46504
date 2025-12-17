@@ -10,8 +10,8 @@ const Benefits = () => {
     },
     {
       icon: Truck,
-      title: "Entrega em toda São José dos Campos",
-      description: "Entrega e instalação grátis em toda a cidade",
+      title: "Entrega Rápida",
+      description: "Entregamos em toda São José dos Campos",
     },
     {
       icon: Shield,
