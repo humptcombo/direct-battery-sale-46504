@@ -34,7 +34,7 @@ const CTA = () => {
               onClick={() => window.location.href = 'tel:+1239079129'}
             >
               <Phone className="h-6 w-6 mr-2" />
-              1239079129
+              (12) 3907-9129
             </Button>
           </div>
         </div>

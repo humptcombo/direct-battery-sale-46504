@@ -20,7 +20,7 @@ const Footer = () => {
             <div className="space-y-3">
               <a href="tel:+1239079129" className="flex items-center gap-2 text-background/80 hover:text-accent transition-colors">
                 <Phone className="h-4 w-4" />
-                1239079129
+                (12) 3907-9129
               </a>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-background/80 hover:text-accent transition-colors">
                 <MessageCircle className="h-4 w-4" />

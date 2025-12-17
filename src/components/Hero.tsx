@@ -47,7 +47,7 @@ const Hero = () => {
                 onClick={() => window.location.href = 'tel:+1239079129'}
               >
                 <Phone className="h-5 w-5 mr-2" />
-                1239079129
+                (12) 3907-9129
               </Button>
             </div>
           </div>
