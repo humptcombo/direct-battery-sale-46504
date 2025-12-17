@@ -4,7 +4,7 @@ import batteriesImage from "@/assets/cral-battery-product.png";
 import heroBackground from "@/assets/hero-background.png";
 
 const Hero = () => {
-  const whatsappNumber = "5512390791129";
+  const whatsappNumber = "1239079129";
   const whatsappMessage = "Olá! Gostaria de solicitar um orçamento para baterias Cral.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -44,10 +44,10 @@ const Hero = () => {
                 size="lg"
                 variant="outline"
                 className="bg-white/10 hover:bg-white/20 text-white border-white/30 h-14 px-8 backdrop-blur-sm"
-                onClick={() => window.location.href = 'tel:+5512390791129'}
+                onClick={() => window.location.href = 'tel:+1239079129'}
               >
                 <Phone className="h-5 w-5 mr-2" />
-                (12) 3907-9129
+                1239079129
               </Button>
             </div>
           </div>
