@@ -7,13 +7,13 @@ const CTA = () => {
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
-    <section className="py-20 text-foreground">
+    <section className="py-20 text-primary-foreground">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center space-y-8">
           <h2 className="text-4xl md:text-5xl font-bold leading-tight">
             Pronto para Garantir a Energia do seu Veículo?
           </h2>
-          <p className="text-xl text-foreground/80">
+          <p className="text-xl text-primary-foreground/80">
             Entre em contato agora mesmo e solicite seu orçamento sem compromisso
           </p>
           
@@ -30,7 +30,7 @@ const CTA = () => {
             <Button 
               size="lg"
               variant="outline"
-              className="border-foreground/30 text-foreground hover:bg-foreground/10 h-16 px-10"
+              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 h-16 px-10"
               onClick={() => window.location.href = 'tel:+551239079129'}
             >
               <Phone className="h-6 w-6 mr-2" />

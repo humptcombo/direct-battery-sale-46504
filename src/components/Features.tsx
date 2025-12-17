@@ -28,14 +28,14 @@ const Features = () => {
     <section className="py-16">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
             Características da Bateria Cral
           </h2>
-          <p className="text-lg text-foreground/80 max-w-2xl mx-auto">
+          <p className="text-lg text-primary-foreground/80 max-w-2xl mx-auto">
             Qualidade premium com tecnologia de última geração
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-4 justify-center">
-            <span className="inline-flex items-center px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium">
+            <span className="inline-flex items-center px-4 py-2 bg-primary/10 text-primary-foreground rounded-full text-sm font-medium">
               Baterias de todos os amperes disponíveis
             </span>
           </div>
@@ -50,8 +50,8 @@ const Features = () => {
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
-                <p className="text-foreground/70">{feature.description}</p>
+                <h3 className="text-xl font-bold mb-2 text-primary-foreground">{feature.title}</h3>
+                <p className="text-primary-foreground/70">{feature.description}</p>
               </div>
             </div>
           ))}
