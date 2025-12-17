@@ -31,7 +31,7 @@ const Features = () => {
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Características da Bateria Cral
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-foreground/80 max-w-2xl mx-auto">
             Qualidade premium com tecnologia de última geração
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-4 justify-center">
@@ -51,7 +51,7 @@ const Features = () => {
               </div>
               <div>
                 <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
-                <p className="text-muted-foreground">{feature.description}</p>
+                <p className="text-foreground/70">{feature.description}</p>
               </div>
             </div>
           ))}
