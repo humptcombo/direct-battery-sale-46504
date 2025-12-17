@@ -2,7 +2,7 @@ import { Phone, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Header = () => {
-  const whatsappNumber = "551239079129";
+  const whatsappNumber = "1239079129";
   const whatsappMessage = "Olá! Gostaria de solicitar um orçamento para baterias Cral.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -15,9 +15,9 @@ const Header = () => {
           </div>
           
           <div className="flex items-center gap-4">
-            <a href="tel:+551239079129" className="hidden md:flex items-center gap-2 text-sm font-medium text-white hover:text-white/80 transition-colors drop-shadow-md">
+            <a href="tel:+1239079129" className="hidden md:flex items-center gap-2 text-sm font-medium text-white hover:text-white/80 transition-colors drop-shadow-md">
               <Phone className="h-4 w-4" />
-              (12) 3907-9129
+              1239079129
             </a>
             
             <Button 
