@@ -29,8 +29,8 @@ const CTA = () => {
             
             <Button 
               size="lg"
-              variant="outline"
-              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 h-16 px-10"
+              variant="ghost"
+              className="border border-primary-foreground/30 text-primary-foreground bg-transparent hover:bg-primary-foreground/10 h-16 px-10"
               onClick={() => window.location.href = 'tel:+551239079129'}
             >
               <Phone className="h-6 w-6 mr-2" />
