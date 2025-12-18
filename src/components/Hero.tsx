@@ -37,7 +37,7 @@ const Hero = () => {
               <Button 
                 size="lg"
                 variant="outline"
-                className="bg-white/10 hover:bg-white/20 text-white border-white/30 h-14 px-8 backdrop-blur-sm"
+                className="bg-transparent border-white/50 text-white hover:bg-white/20 hover:text-white h-14 px-8"
                 onClick={() => window.location.href = 'tel:+551239079129'}
               >
                 <Phone className="h-5 w-5 mr-2" />
