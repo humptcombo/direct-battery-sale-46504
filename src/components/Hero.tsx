@@ -33,20 +33,20 @@ const Hero = () => {
                 <MessageCircle className="h-5 w-5 mr-2" />
                 Solicitar Orçamento
               </Button>
-              
-              <Button 
-                size="lg"
-                variant="outline"
-                className="bg-white/10 hover:bg-white/20 text-white border-white/30 h-14 px-8 backdrop-blur-sm"
-                onClick={() => window.location.href = 'tel:+551239079129'}
-              >
-                <Phone className="h-5 w-5 mr-2" />
-                (12) 3907-9129
-              </Button>
             </div>
           </div>
           
-          <div className="relative flex items-center justify-center">
+          <div className="relative flex flex-col items-center justify-center gap-4">
+            <Button 
+              size="lg"
+              variant="ghost"
+              className="border border-white/30 bg-transparent hover:bg-white/20 text-white h-14 px-8 w-full max-w-md"
+              onClick={() => window.location.href = 'tel:+551239079129'}
+            >
+              <Phone className="h-5 w-5 mr-2" />
+              (12) 3907-9129
+            </Button>
+            
             <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl max-w-md mx-auto">
               <img 
                 src={batteriesImage} 
