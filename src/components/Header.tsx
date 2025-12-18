@@ -22,8 +22,8 @@ const Header = () => {
             
             <Button 
               size="sm"
-              variant="outline"
-              className="bg-transparent border-white/50 text-white hover:bg-white/20 hover:text-white"
+              variant="ghost"
+              className="border border-white/50 text-white bg-transparent hover:bg-white/20 hover:text-white"
               onClick={() => window.open(whatsappUrl, '_blank')}
             >
               <MessageCircle className="h-4 w-4 mr-2" />
