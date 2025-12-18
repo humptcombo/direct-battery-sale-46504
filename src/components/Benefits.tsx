@@ -15,7 +15,7 @@ const Benefits = () => {
     },
     {
       icon: Shield,
-      title: "Garantia Estendida",
+      title: "Garantia",
       description: "Garantia de 12 meses pela fábrica Cral",
     },
     {
